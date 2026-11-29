@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T12:55:35+09:00",
+  "updated_at": "2026-11-29T12:03:55+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 133,
+  "total": 132,
   "partial": false,
   "errors": [],
   "items": [
@@ -220,23 +220,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WJ200000CDZzQMAX",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（地域再エネ水素ステーション保守点検等支援事業）",
-      "institution": "",
-      "area": "全国",
-      "employees": "従業員数の制約なし",
-      "maximum": 2200000,
-      "start": "2026-06-22T07:00:00.000Z",
-      "end": "2026-11-28T09:00:00.000Z",
-      "status": "要確認",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "用途・対象業種が不明なため要確認"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZzQMAX"
     },
     {
       "id": "a0WJ200000CDa1gMAD",
