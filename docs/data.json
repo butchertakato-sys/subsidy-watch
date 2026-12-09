@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T16:44:48+09:00",
+  "updated_at": "2026-12-09T15:47:20+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 113,
+  "total": 116,
   "partial": false,
   "errors": [],
   "items": [
@@ -575,6 +575,23 @@
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXjyMAH"
     },
     {
+      "id": "a0WfQ000004W0x3UAC",
+      "title": "川越市住宅改修補助金",
+      "institution": "",
+      "area": "埼玉県",
+      "employees": "従業員数の制約なし",
+      "maximum": 50000,
+      "start": "2026-09-30T23:45:00.000Z",
+      "end": "2026-12-28T07:30:00.000Z",
+      "status": "対象外候補",
+      "description": "省エネ・改修に関係する制度の可能性があります。対象経費・申請条件は未確認です。",
+      "category": "省エネ・改修",
+      "reasons": [
+        "対象地域に長野県・全国が見当たりません"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004W0x3UAC"
+    },
+    {
       "id": "a0WJ200000CDbPLMA1",
       "title": "【久留米市】中小企業先端設備等導入支援補助金（令和8年度）",
       "institution": "",
@@ -624,6 +641,23 @@
         "対象地域に長野県・全国が見当たりません"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbpCMAT"
+    },
+    {
+      "id": "a0WJ200000CDKBZMA5",
+      "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
+      "institution": "",
+      "area": "東京都",
+      "employees": "従業員数の制約なし",
+      "maximum": 0,
+      "start": "2024-10-29T15:00:00.000Z",
+      "end": "2026-12-28T14:45:00.000Z",
+      "status": "対象外候補",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "対象地域に長野県・全国が見当たりません"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5"
     },
     {
       "id": "a0WJ200000CDHQZMA5",
@@ -743,6 +777,23 @@
         "対象地域に長野県・全国が見当たりません"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0W5h00000ZuemGEAR"
+    },
+    {
+      "id": "a0WfQ000004WLztUAG",
+      "title": "令和8年度第２回ふくいの逸品創造ファンド事業",
+      "institution": "",
+      "area": "福井県",
+      "employees": "300名以下",
+      "maximum": 2000000,
+      "start": "2026-12-01T00:00:00.000Z",
+      "end": "2027-01-29T08:00:00.000Z",
+      "status": "対象外候補",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "対象地域に長野県・全国が見当たりません"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG"
     },
     {
       "id": "a0WJ200000CDXRpMAP",
