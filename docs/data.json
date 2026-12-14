@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T18:41:15+09:00",
+  "updated_at": "2026-12-14T18:59:51+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 116,
+  "total": 114,
   "partial": false,
   "errors": [],
   "items": [
@@ -148,74 +148,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WfQ000003dVevUAE",
-      "title": "GX地域共創補助金2026",
-      "institution": "",
-      "area": "全国",
-      "employees": "従業員数の制約なし",
-      "maximum": 25000000000,
-      "start": "2026-11-09T04:00:00.000Z",
-      "end": "2026-12-14T03:00:00.000Z",
-      "status": "要確認",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "用途・対象業種が不明なため要確認"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE"
-    },
-    {
-      "id": "a0WJ200000CDXkTMAX",
-      "title": "令和８年度展示会出展助成事業",
-      "institution": "",
-      "area": "東京都",
-      "employees": "従業員数の制約なし",
-      "maximum": 1500000,
-      "start": "2026-11-30T15:00:00.000Z",
-      "end": "2026-12-14T07:00:00.000Z",
-      "status": "対象外候補",
-      "description": "販路開拓に関係する制度の可能性があります。対象経費・申請条件は未確認です。",
-      "category": "販路開拓",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX"
-    },
-    {
-      "id": "a0WfQ000003rcVFUAY",
-      "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-      "institution": "",
-      "area": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
-      "employees": "従業員数の制約なし",
-      "maximum": 6000000,
-      "start": "2026-11-16T00:00:00.000Z",
-      "end": "2026-12-14T07:00:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rcVFUAY"
-    },
-    {
-      "id": "a0WJ200000CDXmVMAX",
-      "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
-      "institution": "INPIT外国出願補助金（中間手続補助）",
-      "area": "全国",
-      "employees": "300名以下",
-      "maximum": 500000,
-      "start": "2026-04-01T01:00:00.000Z",
-      "end": "2026-12-14T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "タイトルに食品加工業と異なる特定業種・用途の記載があります"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX"
     },
     {
       "id": "a0WfQ000003tCA5UAM",
@@ -726,6 +658,40 @@
         "用途・対象業種が不明なため要確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP"
+    },
+    {
+      "id": "a0WfQ000004XbmTUAS",
+      "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 4000000000,
+      "start": "2026-12-14T03:00:00.000Z",
+      "end": "2027-01-22T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS"
+    },
+    {
+      "id": "a0WfQ000004HcxpUAC",
+      "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 4000000000,
+      "start": "2026-12-14T03:00:00.000Z",
+      "end": "2027-01-22T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC"
     },
     {
       "id": "a0W5h00000ZuemGEAR",
