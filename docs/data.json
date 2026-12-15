@@ -1,28 +1,10 @@
 {
-  "updated_at": "2026-12-14T18:59:51+09:00",
+  "updated_at": "2026-12-16T01:02:28+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
   "total": 114,
   "partial": false,
   "errors": [],
   "items": [
-    {
-      "id": "a0WfQ000004H0qvUAC",
-      "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
-      "institution": "P21005_脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラム",
-      "area": "全国",
-      "employees": "従業員数の制約なし",
-      "maximum": 0,
-      "start": "2026-12-01T01:00:00.000Z",
-      "end": "2026-12-15T03:00:00.000Z",
-      "status": "関連候補",
-      "description": "商品開発に関係する制度の可能性があります。対象経費・申請条件は未確認です。",
-      "category": "商品開発",
-      "reasons": [
-        "用途が関心分野に近いとタイトルから推定",
-        "申請資格・対象経費は未確認"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC"
-    },
     {
       "id": "a0WJ200000CDa1bMAD",
       "title": "令和８年度 脱炭素成長型経済構造移行推進対策費補助金 （業務用建築物の脱炭素改修加速化事業）",
@@ -148,91 +130,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WfQ000003tCA5UAM",
-      "title": "⼩規模事業者持続化補助⾦＜⼀般型 災害支援枠（令和8年熊本地震）＞2次公募【商⼯会地区】",
-      "institution": "",
-      "area": "熊本県",
-      "employees": "20名以下",
-      "maximum": 2000000,
-      "start": "2026-11-02T08:00:00.000Z",
-      "end": "2026-12-15T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003tCA5UAM"
-    },
-    {
-      "id": "a0WfQ000003lu8IUAQ",
-      "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
-      "institution": "",
-      "area": "全国",
-      "employees": "従業員数の制約なし",
-      "maximum": 500000000,
-      "start": "2026-10-16T06:00:00.000Z",
-      "end": "2026-12-15T08:00:00.000Z",
-      "status": "要確認",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "用途・対象業種が不明なため要確認"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003lu8IUAQ"
-    },
-    {
-      "id": "a0WfQ000003ao2zUAA",
-      "title": "令和８年度 第３回 事業承継支援助成金",
-      "institution": "",
-      "area": "東京都",
-      "employees": "300名以下",
-      "maximum": 2000000,
-      "start": "2026-10-13T00:00:00.000Z",
-      "end": "2026-12-15T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ao2zUAA"
-    },
-    {
-      "id": "a0WfQ000003iibVUAQ",
-      "title": "小規模事業者持続化補助金＜一般型 災害支援枠（令和８年熊本地震）＞２次公募【商工会議所地区】",
-      "institution": "",
-      "area": "熊本県",
-      "employees": "20名以下",
-      "maximum": 2000000,
-      "start": "2026-11-02T08:00:00.000Z",
-      "end": "2026-12-15T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "販路開拓に関係する制度の可能性があります。対象経費・申請条件は未確認です。",
-      "category": "販路開拓",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003iibVUAQ"
-    },
-    {
-      "id": "a0WfQ000003kEuHUAU",
-      "title": "小規模事業者持続化補助金＜創業型＞ 第４回受付締切",
-      "institution": "",
-      "area": "全国",
-      "employees": "20名以下",
-      "maximum": 2000000,
-      "start": "2026-11-05T06:00:00.000Z",
-      "end": "2026-12-15T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "販路開拓に関係する制度の可能性があります。対象経費・申請条件は未確認です。",
-      "category": "販路開拓",
-      "reasons": [
-        "創業期間の要件に合わない可能性があります"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003kEuHUAU"
     },
     {
       "id": "a0WfQ000003pvCDUAY",
@@ -981,6 +878,108 @@
         "用途・対象業種が不明なため要確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PHPxUAO"
+    },
+    {
+      "id": "a0WJ200000CDYiwMAH",
+      "title": "①省CO2型プラスチック高度リサイクル設備導入事業（バリューチェーン）【令和８年度５次公募】",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 7297000000,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYiwMAH"
+    },
+    {
+      "id": "a0WJ200000CDYjRMAX",
+      "title": "②化石資源由来プラスチックを代替する再生可能資源由来素材 の省CO2型製造設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 7297000000,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYjRMAX"
+    },
+    {
+      "id": "a0WJ200000CDYkCMAX",
+      "title": "③太陽光パネルリサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 7297000000,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkCMAX"
+    },
+    {
+      "id": "a0WJ200000CDYkHMAX",
+      "title": "④リチウム蓄電池リサイクル設備導入事業（バリューチェーン）【令和８年度第５次公募】",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 7297000000,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYkHMAX"
+    },
+    {
+      "id": "a0WJ200000CDYk0MAH",
+      "title": "⑤金属破砕・選別設備導入事業（バリューチェーン）【第８年度第５次公募】",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 7297000000,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T03:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYk0MAH"
+    },
+    {
+      "id": "a0WfQ000004PoIfUAK",
+      "title": "令和８年度 国内資源循環体制構築に向けた再エネ関連製品及びベース素材の全体最適化実証事業",
+      "institution": "",
+      "area": "全国",
+      "employees": "従業員数の制約なし",
+      "maximum": 0,
+      "start": "2026-12-15T02:00:00.000Z",
+      "end": "2027-02-15T05:00:00.000Z",
+      "status": "要確認",
+      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
+      "category": "その他",
+      "reasons": [
+        "用途・対象業種が不明なため要確認"
+      ],
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004PoIfUAK"
     },
     {
       "id": "a0WJ200000CDYCmMAP",
