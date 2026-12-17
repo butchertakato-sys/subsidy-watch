@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T18:52:03+09:00",
+  "updated_at": "2026-12-17T11:29:46+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 114,
+  "total": 113,
   "partial": false,
   "errors": [],
   "items": [
@@ -130,23 +130,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WfQ000003pvCDUAY",
-      "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
-      "institution": "",
-      "area": "全国",
-      "employees": "従業員数の制約なし",
-      "maximum": 0,
-      "start": "2026-11-06T00:00:00.000Z",
-      "end": "2026-12-16T14:59:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "タイトルに食品加工業と異なる特定業種・用途の記載があります"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003pvCDUAY"
     },
     {
       "id": "a0WJ200000CDX1KMAX",
