@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T11:29:46+09:00",
+  "updated_at": "2026-12-18T10:30:14+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 113,
+  "total": 112,
   "partial": false,
   "errors": [],
   "items": [
@@ -130,23 +130,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WJ200000CDX1KMAX",
-      "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
-      "institution": "",
-      "area": "東京都",
-      "employees": "従業員数の制約なし",
-      "maximum": 0,
-      "start": "2026-02-05T05:00:00.000Z",
-      "end": "2026-12-17T08:00:00.000Z",
-      "status": "対象外候補",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "対象地域に長野県・全国が見当たりません"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDX1KMAX"
     },
     {
       "id": "a0WJ200000CDYBxMAP",
