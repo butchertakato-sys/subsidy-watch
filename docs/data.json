@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T10:30:14+09:00",
+  "updated_at": "2026-12-19T10:21:05+09:00",
   "source": "Jグランツ（デジタル庁）公開API",
-  "total": 112,
+  "total": 111,
   "partial": false,
   "errors": [],
   "items": [
@@ -130,23 +130,6 @@
         "申請資格・対象経費は未確認"
       ],
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdtMMAT"
-    },
-    {
-      "id": "a0WJ200000CDYBxMAP",
-      "title": "INPIT事業再編計画支援事業補助金（令和８年度）",
-      "institution": "INPIT事業再編計画支援事業補助金",
-      "area": "全国",
-      "employees": "901名以上",
-      "maximum": 6500000,
-      "start": "2026-04-01T01:00:00.000Z",
-      "end": "2026-12-18T08:00:00.000Z",
-      "status": "条件に注意",
-      "description": "補助対象の内容はタイトルだけでは判断できません。公募要領の確認が必要です。",
-      "category": "その他",
-      "reasons": [
-        "従業員数の下限がある可能性があります"
-      ],
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYBxMAP"
     },
     {
       "id": "a0WfQ000003xRGzUAM",
